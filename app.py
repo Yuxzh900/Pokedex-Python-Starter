@@ -19,7 +19,6 @@ data = json.load(pokedex)
 
 
 # def pokedex():
-#     print("Choose language")
 #     lang = input("Choose the language you want to use. The options are English, Japanese, Chinese, French.").lower()
 #     for pokemon in data:
 #         print(pokemon["name"][lang])
@@ -27,21 +26,31 @@ data = json.load(pokedex)
 # pokedex()
 
 # def findtype():
+#     lang = input("Choose the language you want to use. The options are English, Japanese, Chinese, French.").lower()
 #     pokemonfindtype = []
 #     print("Type the same type if you want to find a monotype pokemon.")
 #     type1 = input("Type the frist type you want pokemon for.").capitalize()
 #     type2 = input("Type the second type you want pokemon for.").capitalize()
 #     for pokemon in data:
 #         if type1 in pokemon["type"] and type2 in pokemon["type"]:
-#             pokemonfindtype.append(pokemon["name"]["english"])
+#             pokemonfindtype.append(pokemon["name"][lang])
 #     if len(pokemonfindtype) == 0:
 #             print("Nothing found")
 #     else: print(pokemonfindtype)
 # findtype()
 
-def findname():
-    findname = input("Type to find pokemon name matches.")
-    if findname in data["name"]:
-        print(data[findname])
-    else: print("No Match Found!")
-findname()
+# def findname():
+#     lang = input("Choose the language you want to use. The options are English, Japanese, Chinese, French.").lower()
+#     pokemonfindname = []
+#     findname = input("Type to find pokemon name matches.")
+#     for pokemon in data:
+#         if findname in pokemon["name"]["english"]:
+#             pokemonfindname.append(pokemon["name"][lang])
+#     if len(pokemonfindname) == 0:
+#         print("No Match Found!")
+#     else: print(pokemonfindname)
+# findname()
+
+def movefinder():
+    lang = input("Choose the language you want to use. The options are English, Japanese, Chinese, French.").lower()
+movefinder
