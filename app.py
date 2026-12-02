@@ -28,18 +28,18 @@ pokemonmoves = json.load(moves)
 
 # pokedex()
 
-# def findtype():
-#     pokemonfindtype = []
-#     print("Type the same type if you want to find a monotype pokemon.")
-#     type1 = input("Type the frist type you want pokemon for.").capitalize()
-#     type2 = input("Type the second type you want pokemon for.").capitalize()
-#     for pokemon in data:
-#         if type1 in pokemon["type"] and type2 in pokemon["type"]:
-#             pokemonfindtype.append(pokemon["name"]["english"])
-#     if len(pokemonfindtype) == 0:
-#             print("Nothing found")
-#     else: print(pokemonfindtype)
-# findtype()
+def findtype():
+    pokemonfindtype = []
+    print("Type the same type if you want to find a monotype pokemon.")
+    type1 = input("Type the frist type you want pokemon for.").capitalize()
+    type2 = input("Type the second type you want pokemon for.").capitalize()
+    for pokemon in data:
+        if type1 in pokemon["type"] and type2 in pokemon["type"]:
+            pokemonfindtype.append(pokemon["name"]["english"])
+    if len(pokemonfindtype) == 0:
+            print("Nothing found")
+    else: print(pokemonfindtype)
+findtype()
 
 # def findname():
 #     pokemonfindname = []
@@ -52,13 +52,21 @@ pokemonmoves = json.load(moves)
 #     else: print(pokemonfindname)
 # findname()
 
-def movefinder():
-    pokemonmovefind = []
-    typeamount = input("How many types does your pokemon have? 1 or 2?")
-    if typeamount == "1":
-        type1a = input("What type is your pokemon")
-        for pokemon in pokemonmoves:
-            if type1a in pokemon["type"]:
-                pokemonmovefind.append(pokemon["ename"])
-    print(pokemonmovefind)
-movefinder()
+# def movefinder():
+#     pokemonmovefind = []
+#     typeamount = input("How many types does your pokemon have? 1 or 2?")
+#     if typeamount == "1":
+#         type1a = input("What type is your pokemon")
+#         for pokemon in pokemonmoves:
+#             if type1a in pokemon["type"]:
+#                 pokemonmovefind.append(pokemon["ename"])
+#     if typeamount == "2":
+#         type2a = input("What is the first type of your pokemon")
+#         type2b = input("What is the second type of your pokemon")
+#         for pokemon in pokemonmoves:
+#             if type2a in pokemon["type"]:
+#                 pokemonmovefind.append(pokemon["ename"])
+#             elif type2b in pokemon["type"]:
+#                 pokemonmovefind.append(pokemon["ename"])
+#     print(pokemonmovefind)
+# movefinder()

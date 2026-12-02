@@ -20,7 +20,11 @@ anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
 # greater than 9.0. Then print how many there were.
 # ------------------------------------------------------------
 
-
+def filter():
+    for anime in data:
+        if anime["score"] > 9:
+            print(anime["name"])
+filter()
 
 
 # ------------------------------------------------------------
