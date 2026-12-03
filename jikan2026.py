@@ -12,7 +12,7 @@ with open("Jikan.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
-
+print(data["data"]["title"])
 
 # ------------------------------------------------------------
 # Q1. Filtering and counting
@@ -22,9 +22,9 @@ anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
 
 def filter():
     for anime in data:
-        if anime["score"] > 9:
-            print(anime["name"])
-filter()
+        if anime["data"]["score"] > 9.0:
+            print(anime["data"]["title"])
+# filter()
 
 
 # ------------------------------------------------------------
