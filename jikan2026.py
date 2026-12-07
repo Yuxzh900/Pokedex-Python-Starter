@@ -12,7 +12,7 @@ with open("Jikan.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
-print(data["data"]["title"])
+
 
 # ------------------------------------------------------------
 # Q1. Filtering and counting
@@ -21,10 +21,13 @@ print(data["data"]["title"])
 # ------------------------------------------------------------
 
 def filter():
-    for anime in data:
-        if anime["data"]["score"] > 9.0:
-            print(anime["data"]["title"])
-# filter()
+    x = 0
+    for anime in data["data"]:
+        if anime["score"] > 9.0:
+            print(anime["title"]),print(anime["score"])
+            x+=1
+    print(x)
+#filter()
 
 
 # ------------------------------------------------------------
@@ -33,6 +36,13 @@ def filter():
 # in the list. Round the answer to 2 decimal places.
 # ------------------------------------------------------------
 
+def accumulator():
+    animeave = 0
+    for anime in data["data"]:
+        animeave += anime["score"]
+    animeave = animeave / 25
+    print("%.2f" % animeave)
+accumulator()
 
 
 
@@ -44,7 +54,16 @@ def filter():
 # anime have a number?
 # ------------------------------------------------------------
 
-
+def maxium():
+    max = 0
+    for anime in data["data"]:
+        try:
+            if anime["episodes"] > max:
+                max = anime["episodes"]
+        except TypeError: 
+            continue
+    print(max)
+maxium()
 
 
 # ------------------------------------------------------------
@@ -54,6 +73,10 @@ def filter():
 # Print the title of every anime that has the genre "Comedy".
 # ------------------------------------------------------------
 
-
+def genre():
+    for anime in data["data"]:
+        if "Comedy" in anime["genres"]:
+            print (anime["title"])
+genre()
 
 
