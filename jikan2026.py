@@ -42,7 +42,7 @@ def accumulator():
         animeave += anime["score"]
     animeave = animeave / 25
     print("%.2f" % animeave)
-accumulator()
+#accumulator()
 
 
 
@@ -63,7 +63,7 @@ def maxium():
         except TypeError: 
             continue
     print(max)
-maxium()
+#maxium()
 
 
 # ------------------------------------------------------------
@@ -75,8 +75,9 @@ maxium()
 
 def genre():
     for anime in data["data"]:
-        if "Comedy" in anime["genres"]:
-            print (anime["title"])
+        for genre in anime["genres"]:
+            if genre["name"] == "Comedy":
+                print(anime["title"])
 genre()
 
 
